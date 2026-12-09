@@ -24,7 +24,7 @@ my %WriteMakefileArgs = (
     "Test2::Util::Table" => "0.000162",
     "Test2::V0" => "0.000162"
   },
-  "VERSION" => "0.002012",
+  "VERSION" => "0.003000",
   "test" => {
     "TESTS" => "t/*.t"
   }
