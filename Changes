@@ -1,5 +1,6 @@
 {{$NEXT}}
 
+    - New UUIDs are version 7 by default, so the version moves to 0.003000.
     - Add a built-in pure Perl version 7 UUID generator, used when UUID 0.35 or newer is not installed.
     - Drop the UUID::Tiny requirement. UUID::Tiny, Data::UUID::MT, and Data::UUID are now used only when a backend list names them.
     - Make uuid2bin() and bin2uuid() available with the Data::UUID::MT backend when UUID::Tiny is not installed.

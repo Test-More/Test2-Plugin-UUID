@@ -2,7 +2,7 @@ package Test2::Util::UUID;
 use strict;
 use warnings;
 
-our $VERSION = '0.002012';
+our $VERSION = '0.003000';
 
 use Carp qw/croak/;
 use Time::HiRes ();
